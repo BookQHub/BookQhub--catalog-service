@@ -1,9 +1,8 @@
 import Fastify from "fastify";
-
 import { env } from "./config/env.js";
 import { createPostgresPool } from "./database/postgres.js";
-import healthRoutes from "./health.routes.js";
-
+import healthRoutes from "./routes/health.routes.js";
+import booksRoutes from "./modules/books/books.routes.js";
 interface AppOptions {
   pool?: import("pg").Pool;
 }
@@ -34,6 +33,8 @@ export async function buildApp(options: AppOptions = {}) {
   await app.register(healthRoutes, {
     prefix: "/health",
   });
-
+  await app.register(booksRoutes, {
+    prefix: "/api/v1",
+  });
   return app;
 }
