@@ -2,7 +2,7 @@ import Fastify from "fastify";
 
 import { env } from "./config/env.js";
 import { createPostgresPool } from "./database/postgres.js";
-import healthRoutes from "./modules/books/routes/health.routes.js";
+import healthRoutes from "./health.routes.js";
 
 interface AppOptions {
   pool?: import("pg").Pool;
