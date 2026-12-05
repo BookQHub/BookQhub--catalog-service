@@ -1,0 +1,191 @@
+commit 6f64cd73ef324c6447858a7450c60aa76d458dfd
+Author: Ayoub-45 <ayoubnasraoui161@yahoo.fr>
+Date:   Mon Nov 30 12:58:22 2026 +0100
+
+    add: controller, routes, repository, schema  and service logic to books
+
+commit 57d328cfb1b23a51a8f5fc9ddf5c75533530223a
+Author: Ayoub-45 <ayoubnasraoui161@yahoo.fr>
+Date:   Mon Nov 30 10:48:58 2026 +0100
+
+    delete: move database folder to platform repo
+
+commit 242f8cb6a6efc8074d30aa75a4da1b7ebb81db44
+Author: Ayoub-45 <ayoubnasraoui161@yahoo.fr>
+Date:   Mon Nov 30 09:12:20 2026 +0100
+
+    update: place health route on a sperate route folder
+
+commit d782f735f06bf0811a6d921349d33c7fe3a65d08
+Author: Ayoub-45 <ayoubnasraoui161@yahoo.fr>
+Date:   Mon Nov 30 09:10:35 2026 +0100
+
+    update: place controller, routes, repository in books folder
+
+commit 697cbd47edf98b843c4f6d8431959039333f58af
+Author: Ayoub-45 <ayoubnasraoui161@yahoo.fr>
+Date:   Mon Nov 30 09:03:41 2026 +0100
+
+    update: move health route alongside app.ts
+
+commit f6f33675be44413626cc5fbea1377f82ed48c8dc
+Author: Ayoub-45 <ayoubnasraoui161@yahoo.fr>
+Date:   Mon Nov 30 09:00:29 2026 +0100
+
+    update: remove corepack, install it globally through npm and enable it, finally add npm ci
+
+commit feb27a117a4e4841835182bd71900584cc23261c
+Author: Ayoub-45 <ayoubnasraoui161@yahoo.fr>
+Date:   Mon Nov 30 08:31:10 2026 +0100
+
+    update: place health.routes.ts in the src directory
+
+commit 41db623dcf52e9127de3152b232b96c8c4740a54
+Author: Ayoub-45 <ayoubnasraoui161@yahoo.fr>
+Date:   Thu Nov 19 12:52:28 2026 +0100
+
+    add: dockerize the service
+
+commit e0a29a8b23a00baf293376f7dfa9a441940c8dd9
+Author: Ayoub-45 <ayoubnasraoui161@yahoo.fr>
+Date:   Thu Nov 19 12:51:54 2026 +0100
+
+    update:remove unecessary variables
+
+commit a3f88a316a5418ef583cd3933681eed8e9c76753
+Author: Ayoub-45 <ayoubnasraoui161@yahoo.fr>
+Date:   Thu Nov 19 10:43:20 2026 +0100
+
+    add: implemnent start() function that runs the service
+
+commit 5e02a2dc062790b0a59da763dffce12184383091
+Author: Ayoub-45 <ayoubnasraoui161@yahoo.fr>
+Date:   Thu Nov 19 10:40:59 2026 +0100
+
+    create: .dockerignore file to exclude node_modules
+
+commit b49ff32530369533ea53e38519e0cf2fcad5ec13
+Author: Ayoub-45 <ayoubnasraoui161@yahoo.fr>
+Date:   Thu Nov 19 10:38:35 2026 +0100
+
+    add: implement buildapp() function
+
+commit d3a4280b62f41de40c3c48cd095d566b440607e6
+Author: Ayoub-45 <ayoubnasraoui161@yahoo.fr>
+Date:   Thu Nov 19 10:36:38 2026 +0100
+
+    add: health route to books module
+
+commit cb1abb3f1b8bce4a5c7df12dbfde04691a3fe4bf
+Author: Ayoub-45 <ayoubnasraoui161@yahoo.fr>
+Date:   Thu Nov 19 10:35:11 2026 +0100
+
+    update: env.ts to inject environment variables in a reliable
+
+commit 441538a9d088c0fae1a801a4d223023fe28233d0
+Author: Ayoub-45 <ayoubnasraoui161@yahoo.fr>
+Date:   Thu Nov 19 10:34:12 2026 +0100
+
+    update: configure postgresql database connection to the service
+
+commit a2672831bc124cc4b72083f3bd348c1c450e04d9
+Author: Ayoub-45 <ayoubnasraoui161@yahoo.fr>
+Date:   Thu Nov 19 10:32:38 2026 +0100
+
+    update: add dev, test, and build npm scripts
+
+commit c4a87281954c222ceafcb1265ad00bfb335bbbeb
+Author: Ayoub-45 <ayoubnasraoui161@yahoo.fr>
+Date:   Thu Nov 19 10:31:37 2026 +0100
+
+    create: init typescript
+
+commit 124d1250e34f23c47e0bc5c0d5be19a1019f1c14
+Author: Ayoub-45 <ayoubnasraoui161@yahoo.fr>
+Date:   Thu Nov 19 10:30:44 2026 +0100
+
+    create: add fastify pg pool type
+
+commit 9feed23b9850e0cf06f9b72975f31a9d3bcc4453
+Author: Ayoub-45 <ayoubnasraoui161@yahoo.fr>
+Date:   Thu Nov 19 09:26:02 2026 +0100
+
+    update: folder hierarchey
+
+commit c8f74a49c43ac832495cd482f834cfb15cebd69f
+Author: Ayoub-45 <ayoubnasraoui161@yahoo.fr>
+Date:   Thu Nov 19 09:24:58 2026 +0100
+
+    create: add health router
+
+commit e9d5dc838a519963734a9a416e0daa42ce186888
+Author: Ayoub-45 <ayoubnasraoui161@yahoo.fr>
+Date:   Thu Nov 19 09:20:24 2026 +0100
+
+    create: add database.ts plugin
+
+commit 48c15b3d1d3958093b6250888ec86cfe04ce7ade
+Author: Ayoub-45 <ayoubnasraoui161@yahoo.fr>
+Date:   Thu Nov 19 09:04:28 2026 +0100
+
+    set up architecture
+
+commit fbf0bd38478b4d2d4b72ea43d5e185fd5bec3344
+Author: Ayoub-45 <ayoubnasraoui161@yahoo.fr>
+Date:   Thu Nov 19 08:57:48 2026 +0100
+
+    update: place database files in the root
+
+commit 81e9633d6b08c8fe0da123dbf7c9c73d9c8e967d
+Author: Ayoub-45 <ayoubnasraoui161@yahoo.fr>
+Date:   Thu Nov 19 08:56:59 2026 +0100
+
+    add: install packages for the service
+
+commit 73833f45ac9ad7f08843ef2c0a872b5cca68019a
+Author: Ayoub-45 <ayoubnasraoui161@yahoo.fr>
+Date:   Thu Nov 19 08:45:54 2026 +0100
+
+    create: add seed database file
+
+commit ae71c0b8ae358a6c677204d5388e9db8c45bb3e9
+Author: Ayoub-45 <ayoubnasraoui161@yahoo.fr>
+Date:   Thu Nov 19 08:44:53 2026 +0100
+
+    update: rename to 001_initial_catalog_schema.sql
+
+commit cd934d585f61843a2ee6647c76cb04481b2b7cee
+Author: Ayoub-45 <ayoubnasraoui161@yahoo.fr>
+Date:   Mon Nov 16 11:13:29 2026 +0100
+
+    add: exclude .env file
+
+commit b62d83b6e1adce7205e629932cbf49279c8ba60a
+Author: Ayoub-45 <ayoubnasraoui161@yahoo.fr>
+Date:   Mon Nov 16 10:51:06 2026 +0100
+
+    create/add: initial migration postgresql database and write migration sql scripts: indexes, tables...
+
+commit 44de690c3e8adaf4e5feb0ea9bbfd8d3fbef09bb
+Author: Ayoub-45 <ayoubnasraoui161@yahoo.fr>
+Date:   Mon Nov 16 10:48:05 2026 +0100
+
+    create: create and configure package that serves future npm packages to BookQHub catalog service
+
+commit 9162328bbb31974c846ba3ecdaec24ffed25e8fe
+Author: Ayoub-45 <ayoubnasraoui161@yahoo.fr>
+Date:   Mon Nov 16 10:46:04 2026 +0100
+
+    create: intial Dockerfile that serves the conainerisation of the service
+
+commit 7790ec3aa6590242f21b664ca7fdd8afe4032466
+Author: Ayoub-45 <ayoubnasraoui161@yahoo.fr>
+Date:   Mon Nov 16 08:50:41 2026 +0100
+
+    add: write description to what catalog service does
+
+commit 5ae930fc4646e5bc99c54fe60fea47d740759dad
+Author: Ayoub-45 <ayoubnasraoui161@yahoo.fr>
+Date:   Mon Nov 16 08:47:11 2026 +0100
+
+    first commit
