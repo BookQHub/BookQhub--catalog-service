@@ -5,10 +5,6 @@ import { BooksRepository } from "../../src/modules/books/books.repository.js";
 
 import type { CreateBookInput } from "../../src/modules/books/books.schema.js";
 
-import { config } from "dotenv";
-
-config();
-
 const testDatabaseUrl = process.env.TEST_DATABASE_URL;
 
 if (!testDatabaseUrl) {
