@@ -15,7 +15,7 @@ const booksRoutes: FastifyPluginAsync = async (app) => {
   const controller = new BooksController(app.db);
 
   app.post(
-    "/books",
+    "/book",
     {
       schema: {
         body: CreateBookSchema,
