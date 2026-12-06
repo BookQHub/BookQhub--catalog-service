@@ -90,6 +90,13 @@ export class BooksRepository {
   }
 
   async update(id: string, input: UpdateBookInput): Promise<Book | null> {
+    if (
+      input.title === undefined &&
+      input.description === undefined &&
+      input.first_publication_year === undefined
+    ) {
+      throw new Error("At least one field must be provided for an update");
+    }
     const fields: string[] = [];
     const values: unknown[] = [];
 
