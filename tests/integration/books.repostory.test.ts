@@ -6,6 +6,7 @@ import { BooksRepository } from "../../src/modules/books/books.repository.js";
 import type { CreateBookInput } from "../../src/modules/books/books.schema.js";
 
 const testDatabaseUrl = process.env.TEST_DATABASE_URL;
+console.log(testDatabaseUrl);
 
 if (!testDatabaseUrl) {
   throw new Error("TEST_DATABASE_URL environment variable is required");

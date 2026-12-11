@@ -12,6 +12,11 @@ export async function buildApp(options: AppOptions = {}) {
     logger: {
       level: env.LOG_LEVEL,
     },
+    ajv: {
+      customOptions: {
+        removeAdditional: false,
+      },
+    },
   });
 
   const pool = options.pool ?? createPostgresPool();

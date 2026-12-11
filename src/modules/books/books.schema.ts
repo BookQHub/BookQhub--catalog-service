@@ -1,13 +1,14 @@
 import { Static, Type } from "@sinclair/typebox";
 
 // Shared book representation returned by the API.
+const currentYear = new Date().getFullYear();
 export const BookSchema = Type.Object(
   {
     id: Type.String({ format: "uuid" }),
     title: Type.String({ minLength: 1, maxLength: 500 }),
     description: Type.Union([Type.String(), Type.Null()]),
     first_publication_year: Type.Union([
-      Type.Integer({ minimum: 1, maximum: 9999 }),
+      Type.Integer({ minimum: 1, maximum: currentYear }),
       Type.Null(),
     ]),
     created_at: Type.String({ format: "date-time" }),
@@ -22,7 +23,10 @@ export const CreateBookSchema = Type.Object(
     title: Type.String({ minLength: 1, maxLength: 500 }),
     description: Type.Optional(Type.Union([Type.String(), Type.Null()])),
     first_publication_year: Type.Optional(
-      Type.Union([Type.Integer({ minimum: 1, maximum: 9999 }), Type.Null()]),
+      Type.Union([
+        Type.Integer({ minimum: 1, maximum: currentYear }),
+        Type.Null(),
+      ]),
     ),
   },
   { additionalProperties: false },
@@ -34,7 +38,10 @@ export const UpdateBookSchema = Type.Object(
     title: Type.Optional(Type.String({ minLength: 1, maxLength: 500 })),
     description: Type.Optional(Type.Union([Type.String(), Type.Null()])),
     first_publication_year: Type.Optional(
-      Type.Union([Type.Integer({ minimum: 1, maximum: 9999 }), Type.Null()]),
+      Type.Union([
+        Type.Integer({ minimum: 1, maximum: currentYear }),
+        Type.Null(),
+      ]),
     ),
   },
   {

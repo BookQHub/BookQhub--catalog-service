@@ -77,7 +77,6 @@ export class BooksController {
 
       return reply.send(book);
     } catch (error) {
-      console.log(error);
       return this.handleError(error, reply);
     }
   }
@@ -88,7 +87,6 @@ export class BooksController {
   ) {
     try {
       await this.booksService.delete(request.params.id);
-      reply.send("Book is deleted successfully!");
       return reply.code(204).send();
     } catch (error) {
       return this.handleError(error, reply);
